@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi visor</title>
+
+    <!-- Leaflet -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         MAPA
+         ===================================================== -->
+
+    <div id="mapa"></div>
+
+
+     <!-- =====================================================
+         ATRIBUCION CAPAS
+         ===================================================== -->
+
+    <div id="fuentes-datos">
+        <strong>Fuentes de información geográfica</strong>
+
+        <p>
+            Las capas geográficas proceden del catálogo de
+            <a href="https://geoportal.navarra.es/es/buscar"
+            target="_blank"
+            rel="noopener noreferrer">
+                IDENA – Infraestructura de Datos Espaciales de Navarra
+            </a>.
+        </p>
+
+        <p>
+            Fuente de los datos: SITNA y las entidades titulares
+            correspondientes.
+        </p>
+
+        <p>
+            Datos sujetos a las condiciones de la licencia
+            <a href="https://creativecommons.org/licenses/by/4.0/deed.es"
+            target="_blank"
+            rel="noopener noreferrer">
+                Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)
+            </a>,
+            salvo que los metadatos indiquen otra licencia.
+        </p>
+    </div>
+    <!-- =====================================================
+         LOGOS
+         ===================================================== -->
+
+    <div id="logos-visor">
+
+        <img src="imagenes/logo.png" alt="Logo 1">
+        <img src="imagenes/logo1.png" alt="Logo 2">
+
+    </div>
+
+
+    <!-- =====================================================
+         TÍTULO
+         ===================================================== -->
+
+    <div id="titulo-visor">
+
+        <span class="titulo-Visor">Visor</span>
+        <span class="titulo-Industrial"> Industrial</span>
+        <span class="titulo-Baztan">Baztan</span>
+        <span class="titulo-Bidasoa">Bidasoa</span>
+
+    </div>
+
+
+    <!-- =====================================================
+         ZOOM
+         ===================================================== -->
+
+    <div id="zoom-personalizado">
+
+        <button
+            id="boton-zoom-mas"
+            class="boton-zoom"
+            type="button"
+            aria-label="Acercar">
+            +
+        </button>
+
+        <button
+            id="boton-zoom-menos"
+            class="boton-zoom"
+            type="button"
+            aria-label="Alejar">
+            −
+        </button>
+
+    </div>
+
+
+    <!-- =====================================================
+         BUSCADOR DE MUNICIPIOS
+         ===================================================== -->
+
+    <div id="buscador-municipio">
+
+        <div id="contenedor-buscador-municipio">
+
+            <input
+                type="text"
+                id="entrada-municipio"
+                placeholder="Buscar Casco Urbano..."
+                autocomplete="off"
+            >
+
+            <button
+                id="boton-buscar-municipio"
+                type="button">
+                Buscar
+            </button>
+
+        </div>
+
+
+        <!--
+            LAS RECOMENDACIONES Y COINCIDENCIAS
+            APARECERÁN AQUÍ, DEBAJO DEL BUSCADOR
+        -->
+
+        <div id="resultado-municipio"></div>
+
+    </div>
+
+    
+
+
+
+    
+
+
+    <!-- =====================================================
+         BOTÓN DEL PANEL
+         ===================================================== -->
+
+    <button
+        id="boton-panel"
+        type="button">
+        Recursos
+    </button>
+
+
+    <!-- =====================================================
+         PANEL
+         ===================================================== -->
+
+    <aside id="panel">
+
+
+        <!-- =================================================
+             MAPAS BASE
+             ================================================= -->
+
+        <section>
+
+            <button class="cabecera-seccion" type="button">
+
+                Mapas base
+
+                <span class="flecha">▼</span>
+
+            </button>
+
+
+            <div class="contenido-seccion abierto">
+
+                <div id="mapas-base">
+                    <!-- JavaScript genera las opciones -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CAPAS
+             ================================================= -->
+
+        <section>
+
+            <button class="cabecera-seccion" type="button">
+
+                Capas
+
+                <span class="flecha">▼</span>
+
+            </button>
+
+
+            <div class="contenido-seccion abierto">
+
+                <div id="contenedor-capas">
+                    Cargando capas...
+                </div>
+
+            </div>
+
+        </section>
+
+
+       
+
+
+    </aside>
+
+
+    <!-- =====================================================
+         INFORMACIÓN DEL MAPA
+         ===================================================== -->
+
+    <div id="informacion-mapa">
+
+        <div id="escala-mapa"></div>
+
+        <div id="coordenadas-raton">
+            Coordenadas: —
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         INDICADOR DE CARGA
+         ===================================================== -->
+
+    <div id="indicador-carga">
+
+        <div class="spinner"></div>
+
+        <span>
+            Cargando...
+        </span>
+
+    </div>
+
+
+    <!-- =====================================================
+         LEAFLET
+         ===================================================== -->
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+    <!-- =====================================================
+         JAVASCRIPT PROPIO
+         ===================================================== -->
+
+    <script src="js/visor.js"></script>
+
+</body>
+
+</html>
