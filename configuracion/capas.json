@@ -1,0 +1,117 @@
+
+{
+    "grupos": [
+        {
+            "nombre": "Límites administrativos",
+            "capas": [
+                {
+                    "nombre": "Municipios",
+                    "archivo": "capas/udalerriak.geojson",
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+
+                }
+            ]
+        },
+        {
+            "nombre": "Parcelas industriales",
+            "capas": [
+                {
+                    "nombre": "Baztan",
+                    "archivo": "capas/Parcelas_Industriales_Baztan.geojson",
+                    "archivoNaves": "capas/Edificios_Baztan.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                 {
+                    "nombre": "Bera",
+                    "archivo": "capas/Parcelas_Industriales_Bera.geojson",
+                    "archivoNaves": "capas/Edificios_Bera.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Bertizarana",
+                    "archivo": "capas/Parcelas_Industriales_Bertizarana.geojson",
+                    "archivoNaves": "capas/Edificios_Bertizarana.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Elgorriaga",
+                    "archivo": "capas/Parcelas_Industriales_Elgorriaga.geojson",
+                    "archivoNaves": "capas/Edificios_Elgorriaga.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Etxalar",
+                    "archivo": "capas/Parcelas_Industriales_Etxalar.geojson",
+                    "archivoNaves": "capas/Edificios_Etxalar.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Igantzi",
+                    "archivo": "capas/Parcelas_Industriales_Igantzi.geojson",
+                    "archivoNaves": "capas/Edificios_Igantzi.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Lesaka",
+                    "archivo": "capas/Parcelas_Industriales_Lesaka.geojson",
+                    "archivoNaves": "capas/Edificios_Lesaka.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Doneztebe / Santesteban",
+                    "archivo": "capas/Parcelas_Industriales_Doneztebe.geojson",
+                    "archivoNaves": "capas/Edificios_Doneztebe.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Sunbilla",
+                    "archivo": "capas/Parcelas_Industriales_Sunbilla.geojson",
+                    "archivoNaves": "capas/Edificios_Sunbilla.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                }
+            ]
+        },
+        {
+            "nombre": "Parcelas de interés industrial",
+            "capas": [
+                {
+                    "nombre": "Bera",
+                    "archivo": "capas/Parcelas_Interesantes_Bera.geojson",
+                    "archivoNaves": "capas/Edificios_Bera.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Etxalar",
+                    "archivo": "capas/Parcelas_Interesantes_Etxalar.geojson",
+                    "archivoNaves": "capas/Edificios_Etxalar.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Igantzi",
+                    "archivo": "capas/Parcelas_Interesantes_Igantzi.geojson",
+                    "archivoNaves": "capas/Edificios_Igantzi.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                },
+                {
+                    "nombre": "Zugarramurdi",
+                    "archivo": "capas/Parcelas_Interesantes_Zugarramurdi.geojson",
+                    "archivoNaves": "capas/Edificios_Zugarramurdi.geojson",
+                    "buscarSituacion": true,
+                    "atribucion": "Fuente de las capas: SITNA – Gobierno de Navarra"
+                }
+            ]
+        }
+    ]
+}
